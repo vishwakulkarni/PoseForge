@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "template": "image",
+  "viewport": null,
+  "nodes": [
+    {
+      "id": "identity-1",
+      "type": "imageInput",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "imageUrl": "/storage/pose-library/seed/female-athletic-stance.png",
+        "fileName": "female-athletic-stance.png",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Identity – Woman"
+    },
+    {
+      "id": "identity-2",
+      "type": "imageInput",
+      "position": {
+        "x": 0,
+        "y": 440
+      },
+      "data": {
+        "imageUrl": "/storage/pose-library/seed/male-editorial-lean.png",
+        "fileName": "male-editorial-lean.png",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Identity – Man"
+    },
+    {
+      "id": "prompt-holding-hands",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 0
+      },
+      "data": {
+        "text": "Image 1 is the identity reference for the woman: an adult with deep brown skin, dark hair under a wide black headband, small earrings and a navy and burgundy colour-blocked puffer jacket. Image 2 is the identity reference for the man: an adult with short dark curly hair, a short beard, thick black-rimmed glasses and a dark t-shirt with short cap sleeves. Keep each person's own face, hair, skin tone and clothing, and do not blend the two faces. Neither photo shows their legs: give her beige wide-leg trousers and him black slim trousers, both with white sneakers.\n\nImage 3 is a pose reference only. Copy its posture, spacing, hand contact and framing: the woman on the left and the man on the right stand side by side facing the camera, inner hands clasped at hip height and outer arms relaxed. She laughs with her eyes closed; he smiles broadly at the camera. Do not copy the people, faces, hair or clothes from image 3.\n\nScene: a plain, mottled grey plaster wall with soft, even daylight. Eye-level camera, near full-length framing with some wall above their heads.\n\nPhotoreal editorial portrait with natural skin texture and correct hands. Exactly two people, both adults and fully clothed, affectionate and relaxed. No text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Holding hands"
+    },
+    {
+      "id": "pose-holding-hands",
+      "type": "imageInput",
+      "position": {
+        "x": 960,
+        "y": 0
+      },
+      "data": {
+        "imageUrl": "/storage/pose-library/seed/couple-hand-hold.png",
+        "fileName": "couple-hand-hold.png",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Pose reference – Holding hands"
+    },
+    {
+      "id": "generator-holding-hands",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 0
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 1 – Holding hands"
+    },
+    {
+      "id": "prompt-piggyback",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 720
+      },
+      "data": {
+        "text": "Image 1 is the identity reference for the woman: an adult with deep brown skin, dark hair under a wide black headband, small earrings and a navy and burgundy colour-blocked puffer jacket. Image 2 is the identity reference for the man: an adult with short dark curly hair, a short beard, thick black-rimmed glasses and a dark t-shirt with short cap sleeves. Keep each person's own face, hair, skin tone and clothing, and do not blend the two faces. Neither photo shows their legs: give her beige wide-leg trousers and him black slim trousers, both with white sneakers.\n\nThere is no pose reference for this scene; images 1 and 2 are identity references only. Do not copy their poses or backgrounds.\n\nPose: the man stands and carries the woman piggyback. She is on his back with her arms loosely around his shoulders and her knees at his sides, and he supports her legs under the knees. He leans slightly forward and takes a small step. Her head is beside his, and both faces are clearly visible and laughing.\n\nScene: a tree-lined city park path in late afternoon, warm sunlight and a softly blurred background. Eye-level camera, both people in frame from head to toe.\n\nPhotoreal editorial portrait with natural skin texture and correct hands. Exactly two people, both adults and fully clothed, affectionate and relaxed. No text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Playful piggyback"
+    },
+    {
+      "id": "generator-piggyback",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 720
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 2 – Playful piggyback"
+    },
+    {
+      "id": "prompt-cozy-cafe",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 1440
+      },
+      "data": {
+        "text": "Image 1 is the identity reference for the woman: an adult with deep brown skin, dark hair under a wide black headband, small earrings and a navy and burgundy colour-blocked puffer jacket. Image 2 is the identity reference for the man: an adult with short dark curly hair, a short beard, thick black-rimmed glasses and a dark t-shirt with short cap sleeves. Keep each person's own face, hair, skin tone and clothing, and do not blend the two faces. Neither photo shows their legs: give her beige wide-leg trousers and him black slim trousers, both with white sneakers.\n\nThere is no pose reference for this scene; images 1 and 2 are identity references only. Do not copy their poses or backgrounds.\n\nPose: the couple sits side by side at a small wooden table by the window, shoulders touching. She holds a warm mug in both hands and smiles at him; he rests one forearm on the table and laughs as he looks back at her.\n\nScene: a cozy cafe on a rainy afternoon, raindrops on the window, warm pendant lamps, two mugs and a shared slice of cake on the table. Eye-level camera, framed from the waist up, shallow depth of field.\n\nPhotoreal editorial portrait with natural skin texture and correct hands. Exactly two people, both adults and fully clothed, affectionate and relaxed. No text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Cozy cafe"
+    },
+    {
+      "id": "generator-cozy-cafe",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 1440
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 3 – Cozy cafe"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-prompt-holding-hands-generator-holding-hands",
+      "source": "prompt-holding-hands",
+      "target": "generator-holding-hands",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-holding-hands",
+      "source": "identity-1",
+      "target": "generator-holding-hands",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-identity-2-generator-holding-hands",
+      "source": "identity-2",
+      "target": "generator-holding-hands",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-pose-holding-hands-generator-holding-hands",
+      "source": "pose-holding-hands",
+      "target": "generator-holding-hands",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-prompt-piggyback-generator-piggyback",
+      "source": "prompt-piggyback",
+      "target": "generator-piggyback",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-piggyback",
+      "source": "identity-1",
+      "target": "generator-piggyback",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-identity-2-generator-piggyback",
+      "source": "identity-2",
+      "target": "generator-piggyback",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-prompt-cozy-cafe-generator-cozy-cafe",
+      "source": "prompt-cozy-cafe",
+      "target": "generator-cozy-cafe",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-cozy-cafe",
+      "source": "identity-1",
+      "target": "generator-cozy-cafe",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-identity-2-generator-cozy-cafe",
+      "source": "identity-2",
+      "target": "generator-cozy-cafe",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 2,
+  "template": "image",
+  "viewport": null,
+  "nodes": [
+    {
+      "id": "identity-1",
+      "type": "imageInput",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "imageUrl": "/demo/nri-family-american-poses/indian-family-identity.png",
+        "fileName": "indian-family-identity.png",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Identity – Family"
+    },
+    {
+      "id": "prompt-park-walk",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 0
+      },
+      "data": {
+        "text": "Image 1 is the identity reference for the whole family: a mother with shoulder-length wavy black hair, gold hoop earrings, a long-sleeved teal wrap dress and beige flats; a father with short black hair, light stubble, a tan overshirt over a cream polo, navy trousers and white sneakers; and a toddler with dark curly hair, a mustard cardigan over a white t-shirt, olive trousers and white sneakers. Keep every person's face, hair, skin tone, body proportions and outfit from image 1.\n\nImage 2 is a pose reference only. Copy its walking poses, spacing, full-length framing and eye-level camera: the mother on the left and the father on the right walk towards the camera, each holding one of the toddler's hands, while the toddler skips between them with one foot off the ground. Both parents look down at the toddler and smile; the toddler laughs. Do not copy the people, faces, hair or clothes from image 2.\n\nScene: a paved path through a leafy park in early autumn, golden leaves on the ground, warm low sun behind the trees and a softly blurred background.\n\nPhotoreal family photograph with natural skin texture and correct hands. Exactly three people: one mother, one father, one toddler. No text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Walk in the park"
+    },
+    {
+      "id": "pose-park-walk",
+      "type": "imageInput",
+      "position": {
+        "x": 960,
+        "y": 0
+      },
+      "data": {
+        "imageUrl": "/demo/nri-family-american-poses/american-pose-01-walking.png",
+        "fileName": "american-pose-01-walking.png",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Pose reference – Walk in the park"
+    },
+    {
+      "id": "generator-park-walk",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 0
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 1 – Walk in the park"
+    },
+    {
+      "id": "prompt-picnic",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 720
+      },
+      "data": {
+        "text": "Image 1 is the identity reference for the whole family: a mother with shoulder-length wavy black hair, gold hoop earrings, a long-sleeved teal wrap dress and beige flats; a father with short black hair, light stubble, a tan overshirt over a cream polo, navy trousers and white sneakers; and a toddler with dark curly hair, a mustard cardigan over a white t-shirt, olive trousers and white sneakers. Keep every person's face, hair, skin tone, body proportions and outfit from image 1.\n\nThere is no pose reference for this scene; image 1 is the only image. Do not repeat its standing pose or studio background.\n\nScene: the family sits together on a checked picnic blanket on the grass under a large shady tree. The mother sits on the left with her legs folded to one side and offers the toddler a slice of watermelon. The toddler sits in the middle and reaches for it with both hands. The father sits on the right, leaning back on one hand and laughing. A wicker basket, a bowl of fruit and sandwiches are on the blanket.\n\nCamera: eye level with the seated family, all three fully in frame. Soft midday light filtered through the leaves, relaxed and cheerful mood.\n\nPhotoreal family photograph with natural skin texture and correct hands. Exactly three people: one mother, one father, one toddler. No text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Picnic"
+    },
+    {
+      "id": "generator-picnic",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 720
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 2 – Picnic"
+    },
+    {
+      "id": "prompt-beach-portrait",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 1440
+      },
+      "data": {
+        "text": "Image 1 is the identity reference for the whole family: a mother with shoulder-length wavy black hair, gold hoop earrings, a long-sleeved teal wrap dress and beige flats; a father with short black hair, light stubble, a tan overshirt over a cream polo, navy trousers and white sneakers; and a toddler with dark curly hair, a mustard cardigan over a white t-shirt, olive trousers and white sneakers. Keep every person's face, hair, skin tone, body proportions and outfit from image 1.\n\nImage 2 is a pose reference only. Copy its close embrace and framing from the thighs up: the father stands in the middle, turned towards the left, holding the toddler in his arms on the left of the frame; the mother stands on the right, hugging the father from behind with her cheek against his shoulder. The father looks down at the toddler, and everyone smiles with relaxed or closed eyes. Do not copy the people, faces, hair or clothes from image 2.\n\nScene: a quiet beach at golden hour with calm sea and a soft green headland in the blurred background. Warm low sunlight, gentle rim light on the hair and a light breeze.\n\nPhotoreal family photograph with natural skin texture and correct hands. Exactly three people: one mother, one father, one toddler. No text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Golden-hour beach portrait"
+    },
+    {
+      "id": "pose-beach-portrait",
+      "type": "imageInput",
+      "position": {
+        "x": 960,
+        "y": 1440
+      },
+      "data": {
+        "imageUrl": "/storage/pose-library/seed/group-family-beach.png",
+        "fileName": "group-family-beach.png",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Pose reference – Golden-hour beach portrait"
+    },
+    {
+      "id": "generator-beach-portrait",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 1440
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 3 – Golden-hour beach portrait"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-prompt-park-walk-generator-park-walk",
+      "source": "prompt-park-walk",
+      "target": "generator-park-walk",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-park-walk",
+      "source": "identity-1",
+      "target": "generator-park-walk",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-pose-park-walk-generator-park-walk",
+      "source": "pose-park-walk",
+      "target": "generator-park-walk",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-prompt-picnic-generator-picnic",
+      "source": "prompt-picnic",
+      "target": "generator-picnic",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-picnic",
+      "source": "identity-1",
+      "target": "generator-picnic",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-prompt-beach-portrait-generator-beach-portrait",
+      "source": "prompt-beach-portrait",
+      "target": "generator-beach-portrait",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-beach-portrait",
+      "source": "identity-1",
+      "target": "generator-beach-portrait",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-pose-beach-portrait-generator-beach-portrait",
+      "source": "pose-beach-portrait",
+      "target": "generator-beach-portrait",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    }
+  ]
+}

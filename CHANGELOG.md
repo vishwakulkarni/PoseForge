@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Three Advanced Studio example workflows: "Example: family day out",
+  "Example: couple story" and "Example: baby milestones". Each has three
+  scenes with prompts and reference images wired up, ready to generate.
 - MCP server at `http://127.0.0.1:3000/mcp`: local agents (Claude Code,
   Cursor, local models) can manage characters and poses, build and run
   Advanced Studio workflows, and read history, metrics, engines and
