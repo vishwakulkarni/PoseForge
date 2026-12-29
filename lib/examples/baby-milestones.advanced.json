@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "template": "image",
+  "viewport": null,
+  "nodes": [
+    {
+      "id": "identity-1",
+      "type": "imageInput",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "imageUrl": "/demo/baby-running/img-01.jpg",
+        "fileName": "img-01.jpg",
+        "imageFit": "fit"
+      },
+      "width": 300,
+      "height": 360,
+      "label": "Identity – Baby (fictional)"
+    },
+    {
+      "id": "prompt-first-birthday",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 0
+      },
+      "data": {
+        "text": "Image 1 is the identity reference: a fictional 3D-animated baby boy, about 12 months old, with large round dark-brown eyes, long lashes, chubby rosy cheeks, tousled wavy dark-brown hair and a small dark dot on the forehead. Keep his face, hair, skin tone, proportions and animated style from image 1. Do not copy his outfit, pose or room. There is no pose reference; image 1 is the only image.\n\nOutfit: a light-blue button-up shirt, a small mustard bow tie, soft navy trousers, socks and a paper party hat.\n\nScene: he sits on a soft rug behind a low wooden table with a small vanilla cake decorated with berries, clapping his hands with a delighted open-mouth smile and a little frosting on one cheek. Pastel balloons and plain bunting hang in the blurred living room behind him.\n\nCamera: baby eye level, whole baby and cake in frame. Warm, soft window light and a joyful mood.\n\nHigh-quality stylized 3D animated feature-film look, soft rounded proportions, detailed fabric textures. One baby only, fully dressed, safe and happy. No readable text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – First birthday"
+    },
+    {
+      "id": "generator-first-birthday",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 0
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 1 – First birthday"
+    },
+    {
+      "id": "prompt-playing-with-blocks",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 720
+      },
+      "data": {
+        "text": "Image 1 is the identity reference: a fictional 3D-animated baby boy, about 12 months old, with large round dark-brown eyes, long lashes, chubby rosy cheeks, tousled wavy dark-brown hair and a small dark dot on the forehead. Keep his face, hair, skin tone, proportions and animated style from image 1. Do not copy his outfit, pose or room. There is no pose reference; image 1 is the only image.\n\nOutfit: a green and cream striped long-sleeved t-shirt, soft denim dungarees with full-length legs and socks.\n\nScene: he sits on a cream carpet in a bright playroom and carefully places a red wooden block on top of a small tower of yellow, blue and green blocks. He watches the tower with wide, focused eyes and a proud little smile. A few plain blocks and a wooden toy cart lie nearby.\n\nCamera: baby eye level, slight three-quarter angle, whole baby and tower in frame. Clear morning light and a softly blurred background.\n\nHigh-quality stylized 3D animated feature-film look, soft rounded proportions, detailed fabric textures. One baby only, fully dressed, safe and happy. No readable text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Playing with blocks"
+    },
+    {
+      "id": "generator-playing-with-blocks",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 720
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 2 – Playing with blocks"
+    },
+    {
+      "id": "prompt-story-time",
+      "type": "text",
+      "position": {
+        "x": 400,
+        "y": 1440
+      },
+      "data": {
+        "text": "Image 1 is the identity reference: a fictional 3D-animated baby boy, about 12 months old, with large round dark-brown eyes, long lashes, chubby rosy cheeks, tousled wavy dark-brown hair and a small dark dot on the forehead. Keep his face, hair, skin tone, proportions and animated style from image 1. Do not copy his outfit, pose or room. There is no pose reference; image 1 is the only image.\n\nOutfit: a cozy oatmeal-coloured cable-knit jumper, matching knitted full-length trousers and knitted booties.\n\nScene: he sits upright against big cushions in a reading corner with an open picture book on his lap, one hand on a page showing simple animal pictures. He looks at the page with wonder and a gentle smile. A teddy bear sits beside him and a chunky knit blanket lies next to the cushions.\n\nCamera: baby eye level, whole baby and book in frame. Warm lamplight in the early evening, calm and cozy mood.\n\nHigh-quality stylized 3D animated feature-film look, soft rounded proportions, detailed fabric textures. One baby only, fully dressed, safe and happy. No readable text, logos or watermarks.",
+        "mode": "plain"
+      },
+      "width": 460,
+      "height": 620,
+      "label": "Prompt – Story time"
+    },
+    {
+      "id": "generator-story-time",
+      "type": "imageGenerator",
+      "position": {
+        "x": 1360,
+        "y": 1440
+      },
+      "data": {
+        "engine": "codex",
+        "model": "codex",
+        "aspectRatio": "4:5",
+        "resolution": "1K",
+        "outputs": 1,
+        "activeResultIndex": 0
+      },
+      "width": 420,
+      "height": 620,
+      "label": "Scene 3 – Story time"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-prompt-first-birthday-generator-first-birthday",
+      "source": "prompt-first-birthday",
+      "target": "generator-first-birthday",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-first-birthday",
+      "source": "identity-1",
+      "target": "generator-first-birthday",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-prompt-playing-with-blocks-generator-playing-with-blocks",
+      "source": "prompt-playing-with-blocks",
+      "target": "generator-playing-with-blocks",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-playing-with-blocks",
+      "source": "identity-1",
+      "target": "generator-playing-with-blocks",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    },
+    {
+      "id": "e-prompt-story-time-generator-story-time",
+      "source": "prompt-story-time",
+      "target": "generator-story-time",
+      "sourceHandle": "text",
+      "targetHandle": "prompt",
+      "dataType": "text"
+    },
+    {
+      "id": "e-identity-1-generator-story-time",
+      "source": "identity-1",
+      "target": "generator-story-time",
+      "sourceHandle": "image",
+      "targetHandle": "image",
+      "dataType": "image"
+    }
+  ]
+}

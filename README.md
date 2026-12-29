@@ -231,6 +231,11 @@ keyboard shortcuts and a selection toolbar. Open it at `/studio-advanced`.
 *The bundled "Example: baby running" project: prompts feed image generators, and
 their outputs chain into video generators. Fictional, AI-created subjects.*
 
+Three more ready-to-run examples open beside it: "Example: family day out",
+"Example: couple story" and "Example: baby milestones". Each turns its identity
+photos into three scenes, some with a pose reference. They ship without generated
+results: run a scene to create its image.
+
 ### Automate it: MCP server for local agents
 
 PoseForge serves an MCP endpoint at `http://127.0.0.1:3000/mcp`, so Claude
